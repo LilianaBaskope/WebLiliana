@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva</title>
+    <link rel="stylesheet" href="css/reserva.css">
+</head>
+<body>
+    <header>
+        <h1>Restaurante Baskope</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="cocina.html">Cocina</a></li>
+                <li><a href="reserva.html">Reserva</a></li>
+                <li><a href="ubicacion.html">Ubicación</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contenedor">
+        <section class="reserva-info">
+            <h2>Reserva</h2>
+            <p>
+                <strong> ATENCIÓN ALERGIAS:</strong><br>
+                En caso de no comer algún ingrediente bajo cualquier circunstancia debe ser avisado, sea una alergia, intolerancia o preferencia alimentaria. No siempre podemos hacer modificaciones al momento de su llegada al restaurante, por este motivo agradecemos si nos escriben y adaptaremos el menú.<br><br>
+                Agradecemos que en caso de niños nos avisen ya que algunos de los menús según la edad no son aptos para ellos.<br><br>
+                <strong>CANCELACIONES:</strong><br>
+                Para realizar su reserva se le solicitará una tarjeta de crédito/débito. No se efectuará ningún cargo en ella. Únicamente, en el caso de no asistir a la reserva o cancelar con menos de 24 horas de la fecha y hora reservada, se cobrará 60€ por comensal.<br><br>
+                Para cancelaciones tiene que hacerse a través del correo electrónico o por teléfono.<br>
+                Rogamos puntualidad ya que su mesa estará disponible 15 minutos desde la hora de su reserva.<br>
+                Cualquier duda que tenga con la política de cancelación puede escribirnos al correo electrónico.<br>
+                Muchas gracias.<br><br>
+                Importante: Si no recibes el e-mail de confirmación, por favor envíanos un correo a reservas@restaurantebaskope.es. En el caso de no re-confirmar tu reserva, esta podría quedar cancelada.
+            </p>
+
+            <form class="reserva-form">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" name="telefono" required>
+
+                <label for="fecha">Fecha:</label>
+                <input type="date" id="fecha" name="fecha" required>
+
+                <label for="hora">Hora:</label>
+                <input type="time" id="hora" name="hora" required>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <img src="img/logo.jpg" alt="Logo Baskope">
+        <p>
+            Condiciones de uso y privacidad | Política de cookies <br>
+            Baskope. Todos los derechos reservados. | Diseño: Liliana
+        </p>
+    </footer>
+</body>
+</html>
